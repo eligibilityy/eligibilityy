@@ -6,24 +6,24 @@ Check out [Habi](https://habi.yiliya.studio), [aquarium](https://github.com/elig
 <h3>Listening History</h3>
 <table>
   <tr>
-    <td width="64" align="center"><a href="https://open.spotify.com/track/3XE4ONqvAqbyADR17aoGO4"><img src="https://i.scdn.co/image/ab67616d00001e02279b3e89d5c179aeb939f588" width="48" height="48" alt=""></a></td>
-    <td><a href="https://open.spotify.com/track/3XE4ONqvAqbyADR17aoGO4"><b>Routine Rouge</b></a><br>PARTYNEXTDOOR<br><sub>1 hour ago</sub></td>
+    <td width="64" align="center"><a href="https://open.spotify.com/track/3fTN5WAaWva0QQ14Im1MpE"><img src="https://i.scdn.co/image/ab67616d00001e02fd2c1a5ebf628b83d1ce4264" width="48" height="48" alt=""></a></td>
+    <td><a href="https://open.spotify.com/track/3fTN5WAaWva0QQ14Im1MpE"><b>lost inside</b></a><br>WHVTHEDUCK<br><sub>2 hours ago</sub></td>
   </tr>
   <tr>
-    <td width="64" align="center"><a href="https://open.spotify.com/track/5Mk1tgVrSuoWWwPVFNS0jB"><img src="https://i.scdn.co/image/ab67616d00001e026dee21d6cd1823e4d6231d37" width="48" height="48" alt=""></a></td>
-    <td><a href="https://open.spotify.com/track/5Mk1tgVrSuoWWwPVFNS0jB"><b>Loveeeeeee Song</b></a><br>Rihanna, Future<br><sub>11 hours ago</sub></td>
+    <td width="64" align="center"><a href="https://open.spotify.com/track/09tnsJAOnwLZ1o9Oj5wnNY"><img src="https://i.scdn.co/image/ab67616d00001e02eaad351b5cfc2e3025129166" width="48" height="48" alt=""></a></td>
+    <td><a href="https://open.spotify.com/track/09tnsJAOnwLZ1o9Oj5wnNY"><b>let you go</b></a><br>Astrxplaya, MXSTY.<br><sub>2 hours ago</sub></td>
   </tr>
   <tr>
-    <td width="64" align="center"><a href="https://open.spotify.com/track/2FbGlEPAjNhWvrVvlentVq"><img src="https://i.scdn.co/image/ab67616d00001e02c7ea04a9b455e3f68ef82550" width="48" height="48" alt=""></a></td>
-    <td><a href="https://open.spotify.com/track/2FbGlEPAjNhWvrVvlentVq"><b>Cameras / Good Ones Go Interlude - Medley</b></a><br>Drake<br><sub>11 hours ago</sub></td>
+    <td width="64" align="center"><a href="https://open.spotify.com/track/7ekzcJAhXVYJtteeufyZhq"><img src="https://i.scdn.co/image/ab67616d00001e026e835493851b0d7a1f6dadb1" width="48" height="48" alt=""></a></td>
+    <td><a href="https://open.spotify.com/track/7ekzcJAhXVYJtteeufyZhq"><b>Are We Dreaming</b></a><br>Yere<br><sub>2 hours ago</sub></td>
   </tr>
   <tr>
-    <td width="64" align="center"><a href="https://open.spotify.com/track/2pMPWE7PJH1PizfgGRMnR9"><img src="https://i.scdn.co/image/ab67616d00001e027aede4855f6d0d738012e2e5" width="48" height="48" alt=""></a></td>
-    <td><a href="https://open.spotify.com/track/2pMPWE7PJH1PizfgGRMnR9"><b>Bad Religion</b></a><br>Frank Ocean<br><sub>11 hours ago</sub></td>
+    <td width="64" align="center"><a href="https://open.spotify.com/track/1p11wMkUqopzFPZzibX5Nn"><img src="https://i.scdn.co/image/ab67616d00001e02e931e4798faa4ed90ba2a0de" width="48" height="48" alt=""></a></td>
+    <td><a href="https://open.spotify.com/track/1p11wMkUqopzFPZzibX5Nn"><b>dancing in the dark</b></a><br>mercxry, 1aevne<br><sub>2 hours ago</sub></td>
   </tr>
   <tr>
-    <td width="64" align="center"><a href="https://open.spotify.com/track/1HwbgJAU9PZ7YbzKgVgoIF"><img src="https://i.scdn.co/image/ab67616d00001e027aede4855f6d0d738012e2e5" width="48" height="48" alt=""></a></td>
-    <td><a href="https://open.spotify.com/track/1HwbgJAU9PZ7YbzKgVgoIF"><b>Sierra Leone</b></a><br>Frank Ocean<br><sub>11 hours ago</sub></td>
+    <td width="64" align="center"><a href="https://open.spotify.com/track/5Pm4k7IlJrOY2pLzZGRupx"><img src="https://i.scdn.co/image/ab67616d00001e0236b8e1704c7e5585659ed8ae" width="48" height="48" alt=""></a></td>
+    <td><a href="https://open.spotify.com/track/5Pm4k7IlJrOY2pLzZGRupx"><b>Dérive</b></a><br>Adi T<br><sub>2 hours ago</sub></td>
   </tr>
 </table>
 
