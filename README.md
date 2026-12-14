@@ -6,24 +6,24 @@ Check out [Habi](https://habi.yiliya.studio), [aquarium](https://github.com/elig
 <h3>Listening History</h3>
 <table>
   <tr>
-    <td width="64" align="center"><a href="https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J"><img src="https://i.scdn.co/image/ab67616d00001e02ac9d5d5263e9f03802d6864c" width="48" height="48" alt=""></a></td>
-    <td><a href="https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J"><b>Nicole Kidman</b></a><br>ADÉLA<br><sub>2 hours ago</sub></td>
+    <td width="64" align="center"><a href="https://open.spotify.com/track/3terdrsJOxPmBb8n3pyGdR"><img src="https://i.scdn.co/image/ab67616d00001e02748c15283eb33c190781d9b7" width="48" height="48" alt=""></a></td>
+    <td><a href="https://open.spotify.com/track/3terdrsJOxPmBb8n3pyGdR"><b>be alright</b></a><br>Gabriel Jacoby<br><sub>2 hours ago</sub></td>
   </tr>
   <tr>
-    <td width="64" align="center"><a href="https://open.spotify.com/track/6GnUe75EZm5X8wNtW1WnZs"><img src="https://i.scdn.co/image/ab67616d00001e02d964c9adf9f1ad43cb77916d" width="48" height="48" alt=""></a></td>
-    <td><a href="https://open.spotify.com/track/6GnUe75EZm5X8wNtW1WnZs"><b>still love you</b></a><br>GLM-RST<br><sub>5 hours ago</sub></td>
+    <td width="64" align="center"><a href="https://open.spotify.com/track/3BQes6FigrqLHU08KNtdG0"><img src="https://i.scdn.co/image/ab67616d00001e0276f43fb861247fec28b3d7a9" width="48" height="48" alt=""></a></td>
+    <td><a href="https://open.spotify.com/track/3BQes6FigrqLHU08KNtdG0"><b>Timeless</b></a><br>Snoh Aalegra<br><sub>2 hours ago</sub></td>
   </tr>
   <tr>
-    <td width="64" align="center"><a href="https://open.spotify.com/track/2dOVZMi5IdroToRUyyJFjl"><img src="https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26" width="48" height="48" alt=""></a></td>
-    <td><a href="https://open.spotify.com/track/2dOVZMi5IdroToRUyyJFjl"><b>$100,000,000</b></a><br>Don Toliver<br><sub>5 hours ago</sub></td>
+    <td width="64" align="center"><a href="https://open.spotify.com/track/7ypiSkTCbZwybdo3mgZUd9"><img src="https://i.scdn.co/image/ab67616d00001e020e0ad8905acd70287e11ddee" width="48" height="48" alt=""></a></td>
+    <td><a href="https://open.spotify.com/track/7ypiSkTCbZwybdo3mgZUd9"><b>Yes (feat. Sevyn Streeter)</b></a><br>Vedo, Sevyn Streeter<br><sub>2 hours ago</sub></td>
   </tr>
   <tr>
-    <td width="64" align="center"><a href="https://open.spotify.com/track/2i5lgqIvDL1zbt4csn7QLB"><img src="https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26" width="48" height="48" alt=""></a></td>
-    <td><a href="https://open.spotify.com/track/2i5lgqIvDL1zbt4csn7QLB"><b>CENTERSTAGE (feat. Roy Blair)</b></a><br>Don Toliver, Roy Blair<br><sub>5 hours ago</sub></td>
+    <td width="64" align="center"><a href="https://open.spotify.com/track/1POaAJ2xIIxPJPbrN72LyW"><img src="https://i.scdn.co/image/ab67616d00001e023894acdfbeaa61f40f132a77" width="48" height="48" alt=""></a></td>
+    <td><a href="https://open.spotify.com/track/1POaAJ2xIIxPJPbrN72LyW"><b>Yeeha</b></a><br>LAYA<br><sub>2 hours ago</sub></td>
   </tr>
   <tr>
-    <td width="64" align="center"><a href="https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo"><img src="https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26" width="48" height="48" alt=""></a></td>
-    <td><a href="https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo"><b>VOGUE (feat. Tame Impala &amp; FKA Twigs)</b></a><br>Don Toliver, Tame Impala, FKA twigs<br><sub>5 hours ago</sub></td>
+    <td width="64" align="center"><a href="https://open.spotify.com/track/0J6kLqNvkt4IYOmyvOBiWA"><img src="https://i.scdn.co/image/ab67616d00001e02f19462a8ad049bfb75f53df8" width="48" height="48" alt=""></a></td>
+    <td><a href="https://open.spotify.com/track/0J6kLqNvkt4IYOmyvOBiWA"><b>Fly U Out</b></a><br>Lucky Daye, Leon Thomas<br><sub>2 hours ago</sub></td>
   </tr>
 </table>
 
