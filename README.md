@@ -1,7 +1,5 @@
 [yiliya.studio](https://www.yiliya.studio/)
 
-Check out [Habi](https://habi.yiliya.studio), [aquarium](https://github.com/eligibilityy/aquarium), and [jukebox](https://github.com/eligibilityy/jukebox) ^^
-
 <!-- NOWPLAYING:START -->
 <h3>Listening History</h3>
 <table>
