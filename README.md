@@ -4,24 +4,24 @@
 <h3>Listening History</h3>
 <table>
   <tr>
-    <td width="64" align="center"><a href="https://open.spotify.com/track/2PdIo7ewQPuAsP99LVg9uy"><img src="https://i.scdn.co/image/ab67616d00001e028fc4b0dcfb9509553f195c85" width="48" height="48" alt=""></a></td>
-    <td><a href="https://open.spotify.com/track/2PdIo7ewQPuAsP99LVg9uy"><b>Wrong Way</b></a><br>Sublime<br><sub>yesterday</sub></td>
+    <td width="64" align="center"><a href="https://open.spotify.com/track/64yMq9uyHZKSxaM4eRIrv1"><img src="https://i.scdn.co/image/ab67616d00001e02984ad11f1cdf88d6c32ee60e" width="48" height="48" alt=""></a></td>
+    <td><a href="https://open.spotify.com/track/64yMq9uyHZKSxaM4eRIrv1"><b>Chinay</b></a><br>La Mave<br><sub>4 hours ago</sub></td>
   </tr>
   <tr>
-    <td width="64" align="center"><a href="https://open.spotify.com/track/6QewNVIDKdSl8Y3ycuHIei"><img src="https://i.scdn.co/image/ab67616d00001e022d0e5ab5bd2e234fbcffa3e0" width="48" height="48" alt=""></a></td>
-    <td><a href="https://open.spotify.com/track/6QewNVIDKdSl8Y3ycuHIei"><b>Even Flow</b></a><br>Pearl Jam<br><sub>yesterday</sub></td>
+    <td width="64" align="center"><a href="https://open.spotify.com/track/64yMq9uyHZKSxaM4eRIrv1"><img src="https://i.scdn.co/image/ab67616d00001e02984ad11f1cdf88d6c32ee60e" width="48" height="48" alt=""></a></td>
+    <td><a href="https://open.spotify.com/track/64yMq9uyHZKSxaM4eRIrv1"><b>Chinay</b></a><br>La Mave<br><sub>4 hours ago</sub></td>
   </tr>
   <tr>
-    <td width="64" align="center"><a href="https://open.spotify.com/track/4iEY9hPNfu4iBWnHj431Jv"><img src="https://i.scdn.co/image/ab67616d00001e0201d57705545fc4868c92bbef" width="48" height="48" alt=""></a></td>
-    <td><a href="https://open.spotify.com/track/4iEY9hPNfu4iBWnHj431Jv"><b>My Jealousy - DJ MAX Version</b></a><br>azelia<br><sub>5 days ago</sub></td>
+    <td width="64" align="center"><a href="https://open.spotify.com/track/64yMq9uyHZKSxaM4eRIrv1"><img src="https://i.scdn.co/image/ab67616d00001e02984ad11f1cdf88d6c32ee60e" width="48" height="48" alt=""></a></td>
+    <td><a href="https://open.spotify.com/track/64yMq9uyHZKSxaM4eRIrv1"><b>Chinay</b></a><br>La Mave<br><sub>4 hours ago</sub></td>
   </tr>
   <tr>
-    <td width="64" align="center"><a href="https://open.spotify.com/track/6pD54rNhtxV2RSB4o0UTOL"><img src="https://i.scdn.co/image/ab67616d00001e0284e7c5d76aeb740aea272eef" width="48" height="48" alt=""></a></td>
-    <td><a href="https://open.spotify.com/track/6pD54rNhtxV2RSB4o0UTOL"><b>strike a pose</b></a><br>defyer<br><sub>5 days ago</sub></td>
+    <td width="64" align="center"><a href="https://open.spotify.com/track/64yMq9uyHZKSxaM4eRIrv1"><img src="https://i.scdn.co/image/ab67616d00001e02984ad11f1cdf88d6c32ee60e" width="48" height="48" alt=""></a></td>
+    <td><a href="https://open.spotify.com/track/64yMq9uyHZKSxaM4eRIrv1"><b>Chinay</b></a><br>La Mave<br><sub>4 hours ago</sub></td>
   </tr>
   <tr>
-    <td width="64" align="center"><a href="https://open.spotify.com/track/6pD54rNhtxV2RSB4o0UTOL"><img src="https://i.scdn.co/image/ab67616d00001e0284e7c5d76aeb740aea272eef" width="48" height="48" alt=""></a></td>
-    <td><a href="https://open.spotify.com/track/6pD54rNhtxV2RSB4o0UTOL"><b>strike a pose</b></a><br>defyer<br><sub>5 days ago</sub></td>
+    <td width="64" align="center"><a href="https://open.spotify.com/track/64yMq9uyHZKSxaM4eRIrv1"><img src="https://i.scdn.co/image/ab67616d00001e02984ad11f1cdf88d6c32ee60e" width="48" height="48" alt=""></a></td>
+    <td><a href="https://open.spotify.com/track/64yMq9uyHZKSxaM4eRIrv1"><b>Chinay</b></a><br>La Mave<br><sub>4 hours ago</sub></td>
   </tr>
 </table>
 
