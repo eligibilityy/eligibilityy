@@ -4,24 +4,24 @@
 <h3>Listening History</h3>
 <table>
   <tr>
-    <td width="64" align="center"><a href="https://open.spotify.com/track/1dt6Hed69id2wbmxGwJxCz"><img src="https://i.scdn.co/image/ab67616d00001e02156f19249d0cd5db97307795" width="48" height="48" alt=""></a></td>
-    <td><a href="https://open.spotify.com/track/1dt6Hed69id2wbmxGwJxCz"><b>Jaune</b></a><br>Wale the Sage<br><sub>yesterday</sub></td>
+    <td width="64" align="center"><a href="https://open.spotify.com/track/5BYdnzxaLxqOXk1a94qliS"><img src="https://i.scdn.co/image/ab67616d00001e02310b760b7e4b63bbdd2d2074" width="48" height="48" alt=""></a></td>
+    <td><a href="https://open.spotify.com/track/5BYdnzxaLxqOXk1a94qliS"><b>Echo! (talk to me baby)</b></a><br>The Poles<br><sub>3 hours ago</sub></td>
+  </tr>
+  <tr>
+    <td width="64" align="center"><a href="https://open.spotify.com/track/5BYdnzxaLxqOXk1a94qliS"><img src="https://i.scdn.co/image/ab67616d00001e02310b760b7e4b63bbdd2d2074" width="48" height="48" alt=""></a></td>
+    <td><a href="https://open.spotify.com/track/5BYdnzxaLxqOXk1a94qliS"><b>Echo! (talk to me baby)</b></a><br>The Poles<br><sub>3 hours ago</sub></td>
   </tr>
   <tr>
     <td width="64" align="center"><a href="https://open.spotify.com/track/1dt6Hed69id2wbmxGwJxCz"><img src="https://i.scdn.co/image/ab67616d00001e02156f19249d0cd5db97307795" width="48" height="48" alt=""></a></td>
-    <td><a href="https://open.spotify.com/track/1dt6Hed69id2wbmxGwJxCz"><b>Jaune</b></a><br>Wale the Sage<br><sub>yesterday</sub></td>
+    <td><a href="https://open.spotify.com/track/1dt6Hed69id2wbmxGwJxCz"><b>Jaune</b></a><br>Wale the Sage<br><sub>2 days ago</sub></td>
   </tr>
   <tr>
     <td width="64" align="center"><a href="https://open.spotify.com/track/1dt6Hed69id2wbmxGwJxCz"><img src="https://i.scdn.co/image/ab67616d00001e02156f19249d0cd5db97307795" width="48" height="48" alt=""></a></td>
-    <td><a href="https://open.spotify.com/track/1dt6Hed69id2wbmxGwJxCz"><b>Jaune</b></a><br>Wale the Sage<br><sub>yesterday</sub></td>
+    <td><a href="https://open.spotify.com/track/1dt6Hed69id2wbmxGwJxCz"><b>Jaune</b></a><br>Wale the Sage<br><sub>2 days ago</sub></td>
   </tr>
   <tr>
     <td width="64" align="center"><a href="https://open.spotify.com/track/1dt6Hed69id2wbmxGwJxCz"><img src="https://i.scdn.co/image/ab67616d00001e02156f19249d0cd5db97307795" width="48" height="48" alt=""></a></td>
-    <td><a href="https://open.spotify.com/track/1dt6Hed69id2wbmxGwJxCz"><b>Jaune</b></a><br>Wale the Sage<br><sub>yesterday</sub></td>
-  </tr>
-  <tr>
-    <td width="64" align="center"><a href="https://open.spotify.com/track/1dt6Hed69id2wbmxGwJxCz"><img src="https://i.scdn.co/image/ab67616d00001e02156f19249d0cd5db97307795" width="48" height="48" alt=""></a></td>
-    <td><a href="https://open.spotify.com/track/1dt6Hed69id2wbmxGwJxCz"><b>Jaune</b></a><br>Wale the Sage<br><sub>yesterday</sub></td>
+    <td><a href="https://open.spotify.com/track/1dt6Hed69id2wbmxGwJxCz"><b>Jaune</b></a><br>Wale the Sage<br><sub>2 days ago</sub></td>
   </tr>
 </table>
 
